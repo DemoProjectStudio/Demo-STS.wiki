@@ -5,7 +5,7 @@ The system uses an interactive menu to manage transactions and offers different 
 
 The plugin is also compatible with other economy systems such as Playerpoints, which allows it to easily integrate it into existing servers.
 
-## Key functionalities:
+## Key functionalities
 Buy and sell Pokémon with tokens as the main currency.
 Interactive menu with "sale" and "purchase" buttons.
 Configurable prices based on rarity and type of Pokémon.
